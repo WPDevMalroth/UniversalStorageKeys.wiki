@@ -46,6 +46,7 @@ Installation: drop this block in place, being mindful of the structure around it
 			}
 			
 [REPLACE WITH]
+
             else
             // ConstumeType.None ( it's basically used to know if the crafter has enough resource before starting the process )
             {
@@ -103,6 +104,7 @@ In an unmodified server, this can be found on line 689.
 			
 [SEARCH FOR]
 
+
 				if ( consumeExtra == null )
 				{
 					message = 1044253; // You don't have the components needed to make that.
@@ -112,6 +114,7 @@ In an unmodified server, this can be found on line 689.
 
 
 [REPLACE WITH]
+
                 // UNIVERSAL STORAGE KEYS BEGIN
                 if (consumeExtra == null)
                 {
@@ -137,6 +140,7 @@ method.
 */
 
 [SEARCH FOR]
+
 				if (IsQuantityType(types))
 				{
 					for (int i = 0; i < types.Length; i++)
@@ -150,6 +154,7 @@ method.
 				}
 				
 [REPLACE WITH]
+
                 if (IsQuantityType(types))
                 {
                     for (int i = 0; i < types.Length; i++)
