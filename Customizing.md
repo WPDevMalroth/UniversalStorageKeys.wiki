@@ -1,6 +1,6 @@
 Look in the "Items" subdirectory of this package for example items. In each file, there is a block near the top that looks like this:
 
-`        public override List<StoreEntry> EntryStructure
+`public override List<StoreEntry> EntryStructure
         {
             get
             {
