@@ -1,0 +1,3 @@
+Unpack this package somewhere within your server's "Scripts" directory
+(optional) Read Wikis how to install each file, and follow the instructions. These allow the server to do things like withdraw from keys when crafting, casting, or using arrows
+(optional) Read through the "Extras.cs" file in the "Extras" sub-directory of this package. If you have the XML attachment system, uncomment line #2 of "Extras.cs" to enable the "[keyguard" command, which lets a player choose which items cannot be pulled into keys.
